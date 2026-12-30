@@ -32,4 +32,4 @@ Systems drift toward entropy unless something holds the line. Stand Sure builds 
 
 Stand Sure is an independent engineering lab. Sponsorships directly fund ongoing maintenance of our open-source agent safety rails, local-first personal knowledge tools (`ypka` / `SeeSaw`), and independent writing on safe human-in-the-loop agent systems and accessible mathematics.
 
-*More at [stand--sure.com](https://www.stand--sure.com/).*
+*More at [stand--sure.com](https://www.stand--sure.com/) · [Observability Standard](https://github.com/stand-sure-org/.github/blob/main/docs/observability.md).*
